@@ -1,2 +1,2 @@
 SAGES Sytème d'Aide à la Gestion des Etablissment Scolaire.
-c'est un plate de gestion des etablissement scolaire primaire et secondaire.
+c'est un plate forme  open source de gestion des etablissement scolaire primaire et secondaire. elle permet de gerer: les inscriptions des élèves, le recrutement des élèves, les emplois de temps, les parametres tranche, les élèves, les cours, les salles, les examens, les années, la discipline, les statistiques et le materiels dans un établissment scolaire. 
