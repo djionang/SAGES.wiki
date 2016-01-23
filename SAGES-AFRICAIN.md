@@ -1,4 +1,4 @@
-# SAGES: Sytème d'Aide à la Gestion des Etablissemente Scolaire.  
+# SAGES: **Sytème d'Aide à la Gestion des Etablissemente Scolaire Africain.**  
 
 c'est un plateforme  open source de gestion des établissements scolaire primaire et secondaire.   
 Elle permet de gerer:   
